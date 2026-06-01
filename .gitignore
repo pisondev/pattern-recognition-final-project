@@ -1,0 +1,30 @@
+# Markdown policy: keep only README.md tracked.
+*.md
+!README.md
+
+# Local Kaggle dataset and raw archives.
+archive-kaggle/
+*.zip
+
+# Python caches and local environments.
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Notebook/runtime noise.
+.ipynb_checkpoints/
+outputs/
+models/
+*.joblib
+*.pkl
+
+# OS/editor files.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
